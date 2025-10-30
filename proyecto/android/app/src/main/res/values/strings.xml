@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Calculadora2</string>
+    <string name="title_activity_main">Calculadora2</string>
+    <string name="package_name">com.calculadoraa2.com</string>
+    <string name="custom_url_scheme">com.calculadoraa2.com</string>
+</resources>
